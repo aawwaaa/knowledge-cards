@@ -1,0 +1,99 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+  animation: itemEntrance 0.3s ease both;
+}
+
+@keyframes itemEntrance {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* ─── Unused ─── */
+.unused {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.unused:hover {
+  border-color: var(--border-accent);
+  background: var(--bg-card-hover);
+}
+
+/* ─── Used ─── */
+.used {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  opacity: 0.6;
+}
+
+.used:hover {
+  opacity: 0.8;
+}
+
+/* ─── Icon ─── */
+.icon {
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+}
+
+/* ─── Body ─── */
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.identity {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.signatureLabel {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* ─── Badge ─── */
+.badge {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.625rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.badgeUnused {
+  color: var(--success);
+  background: var(--success-bg);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badgeUsed {
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+}

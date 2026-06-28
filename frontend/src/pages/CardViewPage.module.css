@@ -1,0 +1,189 @@
+/* ─── Modal Overlay ─── */
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+  padding: 2rem 1rem;
+}
+
+.backdropHint {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.6);
+  pointer-events: none;
+  z-index: 1001;
+}
+
+/* ─── Modal Container ─── */
+.modalContainer {
+  width: 100%;
+  max-width: 680px;
+  background: #fff;
+  border-radius: 4px;
+  padding: 2rem;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 1002;
+}
+
+.modalTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1rem;
+}
+
+.modalByline {
+  text-align: right;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.modalContent {
+  min-height: 200px;
+  line-height: 1.75;
+  color: var(--text-primary);
+  font-size: 0.9375rem;
+}
+
+.noContent {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 3rem 0;
+}
+
+/* ─── Scroll Prompt ─── */
+.scrollPrompt {
+  text-align: center;
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1002;
+}
+
+/* ─── Discussion Area ─── */
+.discussionArea {
+  width: 100%;
+  max-width: 680px;
+  background: #fff;
+  border-radius: 4px;
+  padding: 1.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 1002;
+}
+
+/* ─── Loading / Error / Not Found Overlay States ─── */
+.loadingState,
+.errorState,
+.notFoundState {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+}
+
+.loadingInner,
+.errorInner,
+.notFoundInner {
+  background: #fff;
+  border-radius: 4px;
+  padding: 2rem;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* ─── Error / Not Found Shared Elements ─── */
+.errorIcon {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  opacity: 0.5;
+}
+
+.errorTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.errorDesc {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.backBtn {
+  padding: 0.625rem 1.5rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-inverse);
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .modalContainer {
+    padding: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .modalTitle {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .overlay {
+    padding: 1rem 0.75rem;
+  }
+
+  .modalContainer {
+    padding: 1.25rem;
+    margin-top: 2rem;
+    border-radius: 3px;
+  }
+
+  .modalTitle {
+    font-size: 1.125rem;
+  }
+
+  .discussionArea {
+    padding: 1rem;
+    border-radius: 3px;
+  }
+
+  .backBtn {
+    min-height: 44px;
+  }
+
+  .errorTitle {
+    font-size: 1.25rem;
+  }
+
+  .errorDesc {
+    font-size: 0.875rem;
+  }
+}

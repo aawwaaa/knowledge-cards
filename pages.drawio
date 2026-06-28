@@ -1,0 +1,271 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5" pages="4">
+  <diagram name="home" id="_cIRyDjzTRm-MPBVVjFl">
+    <mxGraphModel dx="1426" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-2" value="&lt;font style=&quot;font-size: 27px;&quot;&gt;欢迎来到 Knowledge Cards!&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="360" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-4" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="160" width="320" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-5" value="标题" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="240" y="160" width="320" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-6" value="署名(可选)" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="240" y="180" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-7" value="预览/代码" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="500" y="180" width="60" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-8" value="Markdown or preview" style="rounded=0;whiteSpace=wrap;html=1;align=center;labelPosition=center;verticalLabelPosition=middle;verticalAlign=middle;spacingTop=20;" vertex="1" parent="1">
+          <mxGeometry x="240" y="200" width="320" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-9" value="提交" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="360" y="460" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-11" value="分享你的知识，来获得抽卡机会" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="240" y="120" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-12" value="库" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="720" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-13" value="抽卡" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="613" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-14" value="提交成功，抽卡次数 + 3，&lt;u&gt;&lt;font style=&quot;color: rgb(0, 255, 255);&quot;&gt;前往抽卡&lt;/font&gt;&lt;/u&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=light-dark(#00ff33, #ededed);" vertex="1" parent="1">
+          <mxGeometry x="240" y="510" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-15" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="590" y="280" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-16" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="630" y="240" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-17" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="670" y="200" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-18" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="450" y="470" as="sourcePoint" />
+            <mxPoint x="600" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-19" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="770" y="110" as="sourcePoint" />
+            <mxPoint x="770" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-20" value="动画: 当提交成功后，抽卡次数可视成小球，飞入`库`中" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="495" y="460" width="310" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-21" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="720" y="115" width="60" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="y9aBRS1oPpKCnHvVIbt2-22" value="提交成功后拥有所有权的卡飞到`库`中" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="520" y="440" width="220" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="XGjX1ZCR8Tzhty50frkK" name="draw">
+    <mxGraphModel dx="1426" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="z6EXVY3-sPTMoINRwucb-1" value="抽卡" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="354" y="237" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-2" value="库" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="720" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-3" value="上传" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="613" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-4" value="剩余 &lt;font style=&quot;color: light-dark(rgb(0, 191, 255), rgb(237, 237, 237)); font-size: 25px;&quot;&gt;10&lt;/font&gt; 次机会" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="354" y="187" width="126" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-5" value="抽卡 x 10" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="354" y="317" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-6" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="590" y="147" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-7" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="770" y="47" as="sourcePoint" />
+            <mxPoint x="640" y="147" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-8" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="187" as="sourcePoint" />
+            <mxPoint x="450" y="287" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-9" value="动画: 当抽卡时，抽卡次数可视成小球，飞入`按钮`中" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="500" y="247" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-10" value="卡片内容" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="152" width="210" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-11" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="270" y="267" as="sourcePoint" />
+            <mxPoint x="410" y="227" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-12" value="动画：单抽结果从屏幕边缘飞入中央" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="45" y="447" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-13" value="用户可点击卡片进入详情界面，或点击边缘使卡片飞入库中" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="477" width="340" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-14" value="十连抽卡片排成5列2行，操作同理" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="507" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-15" value="标题" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="50" y="152" width="210" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="z6EXVY3-sPTMoINRwucb-16" value="署名" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="110" y="412" width="150" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="nmM7rNalL8zq97dqj1j5" name="library">
+    <mxGraphModel dx="1426" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-ayCfezvT65JeXkqDBDp-1" value="上传" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="613" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-2" value="抽卡" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="720" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-3" value="管理" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="720" y="40" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-4" value="点击管理后可批量选中资源进行导出/删除" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="583" y="90" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-5" value="抽卡机会 ( 10 )" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="53" y="40" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-6" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="613" y="70" as="sourcePoint" />
+            <mxPoint x="53" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-7" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="53" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-8" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="103" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-9" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="153" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-10" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="203" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-11" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="253" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-12" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="303" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-13" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="353" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-14" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="403" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-15" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="453" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-16" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="503" y="80" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-17" value="" style="triangle;whiteSpace=wrap;html=1;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="583" y="40" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-18" value="可视化为小球，鼠标移动上去可以显示identity" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="53" y="120" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-19" value="已上传卡片" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="53" y="154.65999999999997" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-20" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="613" y="184.65999999999997" as="sourcePoint" />
+            <mxPoint x="53" y="184.65999999999997" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-21" value="" style="triangle;whiteSpace=wrap;html=1;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="583" y="154.65999999999997" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-22" value="标题" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="53" y="200" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-23" value="标题" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="148" y="200" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-24" value="拥有卡片" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="53" y="314.65999999999997" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-25" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="613" y="344.65999999999997" as="sourcePoint" />
+            <mxPoint x="53" y="344.65999999999997" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-26" value="" style="triangle;whiteSpace=wrap;html=1;rotation=90;" vertex="1" parent="1">
+          <mxGeometry x="583" y="314.65999999999997" width="20" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-27" value="标题" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="53" y="360" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-28" value="标题" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="148" y="360" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-29" value="导入" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="613" y="40" width="107" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="-ayCfezvT65JeXkqDBDp-30" value="导入的新资源会飞进对应位置" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="613" y="120" width="180" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="4YKAx_FcPb__c9vhfVAg" name="card">
+    <mxGraphModel dx="1426" dy="874" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a-Ow5iptU-yy_UPc2xEb-1" value="内容" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="206" y="57" width="400" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="a-Ow5iptU-yy_UPc2xEb-2" value="标题" style="rounded=0;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="205" y="57" width="400" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="a-Ow5iptU-yy_UPc2xEb-3" value="署名" style="rounded=0;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="1">
+          <mxGeometry x="205" y="77" width="260" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="a-Ow5iptU-yy_UPc2xEb-4" value="向下滚动为讨论区" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="365" y="497" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a-Ow5iptU-yy_UPc2xEb-5" value="讨论区" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="205" y="553" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a-Ow5iptU-yy_UPc2xEb-6" value="点击两侧空白处退出" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="50" y="25" width="130" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

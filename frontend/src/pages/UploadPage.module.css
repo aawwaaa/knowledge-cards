@@ -1,0 +1,378 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ─── Heading Group ─── */
+.headingGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mainTitle {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ─── Success Panel ─── */
+.successPanel {
+  background: var(--success-bg);
+  border: 1px solid var(--success);
+  border-radius: 4px;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  animation: panelIn 0.3s ease;
+}
+
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.successText {
+  color: var(--success);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.drawLink {
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.drawLink:hover {
+  opacity: 0.8;
+}
+
+/* ─── Copy identity (small secondary) ─── */
+.copyIdentityBtn {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.copyIdentityBtn:hover {
+  color: var(--text-secondary);
+}
+
+.claimErrorText {
+  font-size: 0.75rem;
+  color: var(--error);
+  margin: 0;
+}
+
+/* ─── Form ─── */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.required {
+  color: var(--error);
+  margin-left: 0.125rem;
+}
+
+.input {
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.input:focus {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.inputError {
+  border-color: var(--error) !important;
+  outline: 2px solid var(--error);
+  outline-offset: 2px;
+}
+
+.fieldFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 1.25rem;
+}
+
+.fieldError {
+  font-size: 0.8125rem;
+  color: var(--error);
+}
+
+.charCount {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  margin-left: auto;
+}
+
+.charCountWarn {
+  color: var(--warning);
+}
+
+/* ─── Editor Section ─── */
+.editorSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.editorHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ─── Toggle Tabs ─── */
+.toggleTabs {
+  display: flex;
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  padding: 3px;
+  gap: 2px;
+}
+
+.toggleTab {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  border-radius: calc(var(--radius-md) - 2px);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-body);
+}
+
+.toggleTab:hover {
+  color: var(--text-primary);
+}
+
+.toggleTabActive {
+  color: var(--text-primary);
+  background: var(--bg-primary);
+}
+
+/* ─── Editor Body ─── */
+.editorBody {
+  position: relative;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 360px;
+  padding: 1rem;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  outline: none;
+  resize: vertical;
+  tab-size: 2;
+  transition: all var(--transition-fast);
+}
+
+.textarea:focus {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.previewContent {
+  min-height: 360px;
+  max-height: 560px;
+  padding: 1.25rem;
+  background: var(--bg-primary);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow-y: auto;
+}
+
+.previewPlaceholder {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.editorFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 1.25rem;
+}
+
+/* ─── Submit ─── */
+.submitBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, var(--success), #15803d);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  align-self: flex-start;
+  min-width: 180px;
+  font-family: var(--font-body);
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .mainTitle {
+    font-size: 1.625rem;
+  }
+
+  .editorHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .submitBtn {
+    width: 100%;
+  }
+
+  .textarea {
+    min-height: 240px;
+  }
+
+  .previewContent {
+    min-height: 240px;
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mainTitle {
+    font-size: 1.375rem;
+  }
+
+  .subtitle {
+    font-size: 0.875rem;
+  }
+
+  .form {
+    gap: 1rem;
+  }
+
+  .input {
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+    min-height: 44px;
+  }
+
+  .textarea {
+    min-height: 200px;
+    padding: 0.75rem;
+    font-size: 0.8125rem;
+  }
+
+  .previewContent {
+    min-height: 200px;
+    max-height: 320px;
+    padding: 1rem;
+  }
+
+  .submitBtn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9375rem;
+    min-height: 44px;
+    min-width: unset;
+  }
+
+  .toggleTab {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+    min-height: 44px;
+  }
+
+  .fieldFooter {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .editorFooter {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}
